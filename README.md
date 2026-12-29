@@ -137,6 +137,40 @@ TuryPluralCategory.of(22, Locale.forLanguageTag("ru"))          // Few
 The category is the platform's CLDR rules: iOS's (the probe table), `android.icu.text.PluralRules` on Android. The
 count is written for the locale (`1.000.000` in pt-BR) on both.
 
+## The app's own texts, from one file
+
+An app for both platforms writes each text once, one a line: the key, then its words in each language.
+
+```text
+order.title|Order|Pedido
+order.empty|No orders yet|Nenhum pedido ainda
+```
+
+`@turystack/native-i18n/texts` turns it into the app's String Catalog and into the words Android registers:
+
+```ts
+import { defineTexts, generateTexts, staleTexts } from '@turystack/native-i18n/texts'
+
+const texts = defineTexts({
+  languages: ['en', 'pt-BR'],
+  tables: [
+    {
+      source: 'apps/customer/texts',                                    // a file, or a folder of *.txt
+      ios: 'apps/customer/ios/CustomerApp/Localizable.xcstrings',
+      android: 'apps/customer/android/src/main/resources/texts/customer.json',
+      androidChanges: 'apps/customer/texts-android.txt',                // what names Apple's store or device
+      code: [{ folder: 'apps/customer/ios', pattern: '**/*.swift' }],   // word("order.titel") is refused
+    },
+  ],
+})
+
+generateTexts(root, texts)  // writes the ones that changed, and answers which
+staleTexts(root, texts)     // the ones out of date: for a check, writes nothing
+```
+
+It refuses a line without every language, a key written twice, a key the code reads and nobody wrote, and an Android
+change of a key that does not exist. `@turystack/native-config` runs both with the rest of an app's generated files.
+
 ## Error text
 
 `TuryErrorText` turns an error into words as react-i18n's `useErrorText`: a code's prefix is its namespace

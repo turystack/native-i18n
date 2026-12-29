@@ -8,11 +8,20 @@
   "engines": {
     "node": ">=22.18"
   },
+  "exports": {
+    "./texts": {
+      "types": "./texts/index.d.ts",
+      "default": "./texts/index.mjs"
+    },
+    "./keys.json": "./keys.json",
+    "./package.json": "./package.json"
+  },
   "files": [
     "Package.swift",
     "ios",
     "android/nativei18n/build.gradle.kts",
     "android/nativei18n/src/main",
+    "texts",
     "keys.json",
     "extra-labels.*.json",
     "!**/build",
