@@ -42,6 +42,11 @@ jobs:
         working-directory: native-i18n
         run: pnpm install --frozen-lockfile
 
+      # The generator of native-i18n runs the sources of react-i18n.
+      - name: Install react-i18n
+        working-directory: react-i18n
+        run: pnpm install --frozen-lockfile
+
       - name: Generated Files
         working-directory: native-i18n
         run: pnpm check:generated
