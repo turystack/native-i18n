@@ -1,0 +1,226 @@
+{
+  "disabledReason": {
+    "unavailable": "Indisponível"
+  },
+  "common": {
+    "back": "Voltar",
+    "ok": "OK",
+    "done": "Concluído"
+  },
+  "indicator": {
+    "count": "{count} novos",
+    "overflow": "{max}+",
+    "dot": "Novidade"
+  },
+  "notifications": {
+    "markRead": "Marcar como lida",
+    "markUnread": "Marcar como não lida"
+  },
+  "passwordInput": {
+    "rules": {
+      "minLength": "Pelo menos {count} caracteres",
+      "uppercase": "Uma letra maiúscula",
+      "lowercase": "Uma letra minúscula",
+      "digit": "Um número",
+      "special": "Um caractere especial"
+    }
+  },
+  "otpInput": {
+    "label": "Código de uso único",
+    "resend": "Reenviar código",
+    "resendIn": "Reenviar em {time}"
+  },
+  "input": {
+    "counter": "{count} de {max} caracteres"
+  },
+  "select": {
+    "clear": "Limpar seleção",
+    "more": "+{count}",
+    "emptyDescription": "Tente outra busca ou volte mais tarde.",
+    "errorDescription": "Confira a conexão e tente de novo.",
+    "denied": "Sem acesso a estas opções",
+    "deniedDescription": "Peça acesso a quem administra a sua conta."
+  },
+  "colorPicker": {
+    "custom": "Cor personalizada",
+    "hue": "Matiz",
+    "saturation": "Saturação",
+    "brightness": "Brilho"
+  },
+  "collapsible": {
+    "expanded": "Expandido",
+    "collapsed": "Recolhido"
+  },
+  "phoneInput": {
+    "selectedCountry": "País: {country}",
+    "choose": "Escolha o país"
+  },
+  "switch": {
+    "on": "Ligado",
+    "off": "Desligado"
+  },
+  "checkbox": {
+    "checked": "Marcado",
+    "unchecked": "Desmarcado",
+    "mixed": "Misto"
+  },
+  "rating": {
+    "value": "{value} de {max} estrelas"
+  },
+  "slider": {
+    "rangeStart": "Mínimo",
+    "rangeEnd": "Máximo"
+  },
+  "calendar": {
+    "marked": "Marcado",
+    "previousMonth": "Mês anterior",
+    "nextMonth": "Próximo mês"
+  },
+  "dateRangeInput": {
+    "range": "{from} até {to}"
+  },
+  "video": {
+    "play": "Reproduzir",
+    "pause": "Pausar",
+    "soundOn": "Som ligado",
+    "soundOff": "Som desligado"
+  },
+  "timeline": {
+    "done": "Concluído",
+    "current": "Em andamento",
+    "pending": "Pendente",
+    "error": "Falhou"
+  },
+  "filePicker": {
+    "library": "Escolher da galeria",
+    "takePhoto": "Tirar foto",
+    "recordVideo": "Gravar vídeo",
+    "files": "Escolher arquivo"
+  },
+  "uploader": {
+    "add": "Adicionar arquivos",
+    "uploaded": "Enviado"
+  },
+  "errorText": {
+    "unexpected": "Algo deu errado. Tente novamente.",
+    "unprocessableEntity": "Não é possível fazer isso agora."
+  },
+  "wizard": {
+    "step": "Passo {index} de {total}",
+    "counter": "{index}/{total}"
+  },
+  "bulkActions": {
+    "deselectAll": "Desmarcar tudo",
+    "selectAll": "Selecionar tudo"
+  },
+  "carousel": {
+    "pause": "Pausar apresentação",
+    "play": "Reproduzir apresentação"
+  },
+  "field": {
+    "required": "obrigatório"
+  },
+  "numberInput": {
+    "decrease": "Diminuir",
+    "increase": "Aumentar"
+  },
+  "timeInput": {
+    "range": "Entre {from} e {to}",
+    "keyboard": "Digitar a hora",
+    "dial": "Escolher no relógio"
+  },
+  "camera": {
+    "denied": "O acesso à câmera está desligado. Permita nos ajustes do aparelho para continuar.",
+    "openSettings": "Abrir configurações",
+    "unavailable": "Este aparelho não tem câmera.",
+    "failed": "Não foi possível iniciar a câmera. Ela pode estar em uso por outro app."
+  },
+  "deviceAccess": {
+    "allow": "Permitir",
+    "notNow": "Agora não",
+    "openSettings": "Abrir configurações",
+    "unavailable": "Este aparelho não tem esse recurso.",
+    "granted": "Acesso permitido",
+    "camera": {
+      "title": "Permitir o uso da câmera",
+      "description": "Use a câmera para fotografar documentos e ler códigos sem sair do app.",
+      "blocked": "O acesso à câmera está desligado. Ative nas configurações do aparelho."
+    },
+    "location": {
+      "title": "Permitir o uso da localização",
+      "description": "Mostramos no mapa o que está perto de você enquanto usa o app.",
+      "blocked": "O acesso à localização está desligado. Ative nas configurações do aparelho."
+    },
+    "notifications": {
+      "title": "Ativar notificações",
+      "description": "Receba avisos de pedidos, mensagens e lembretes assim que acontecerem.",
+      "blocked": "As notificações estão desligadas. Ative nas configurações do aparelho."
+    }
+  },
+  "notificationSettings": {
+    "permission": "Permissão",
+    "on": "Ativadas",
+    "off": "Desativadas",
+    "quiet": "Entrega silenciosa",
+    "notAsked": "Não ativadas",
+    "enable": "Ativar notificações",
+    "manage": "Gerenciar nas configurações",
+    "channels": "Tipos de notificação",
+    "channelOn": "Ligada",
+    "channelOff": "Desligada"
+  },
+  "barcodeScanner": {
+    "read": "Código lido: {value}"
+  },
+  "cameraCapture": {
+    "shutter": "Tirar foto",
+    "retake": "Tirar outra",
+    "use": "Usar foto",
+    "flip": "Trocar câmera",
+    "flash": "Flash",
+    "flashAuto": "Automático",
+    "flashOn": "Ligado",
+    "flashOff": "Desligado",
+    "guideDocument": "Enquadre o documento na moldura",
+    "guideFace": "Posicione o rosto dentro do oval",
+    "captured": "Foto tirada",
+    "count": "{count} de {max} fotos",
+    "removePhoto": "Remover foto {index}"
+  },
+  "mapView": {
+    "myLocation": "Mostrar minha localização"
+  },
+  "chip": {
+    "valueFormat": "{label}: {value}"
+  },
+  "currencyInput": {
+    "toggleSign": "Trocar sinal"
+  },
+  "molda": {
+    "enums": {
+      "unknown": "Outro"
+    }
+  },
+  "offline": {
+    "title": "Sem conexão",
+    "description": "Você está sem internet. O que aparece pode estar desatualizado.",
+    "updatedAt": "Atualizado às {time}"
+  },
+  "chat": {
+    "newMessages": "Novas mensagens",
+    "placeholder": "Mensagem",
+    "send": "Enviar",
+    "sending": "Enviando",
+    "sent": "Enviada",
+    "failed": "Não enviada",
+    "read": "Lida",
+    "you": "Você",
+    "typingOne": "{name} está digitando…",
+    "typingTwo": "{first} e {second} estão digitando…",
+    "typingSeveral": "{name} e mais {others} estão digitando…"
+  },
+  "connection": {
+    "reconnecting": "Reconectando…",
+    "queued": "O que você enviar sai quando a conexão voltar."
+  }
+}

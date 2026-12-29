@@ -1,0 +1,54 @@
+name: Tests
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: Tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          path: native-i18n
+
+      # Read from the folder beside this one.
+      - name: Checkout react-i18n
+        uses: actions/checkout@v4
+        with:
+          path: react-i18n
+          repository: turystack/react-i18n
+
+      - name: Install Pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          package_json_file: native-i18n/package.json
+
+      - name: Install Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'pnpm'
+          cache-dependency-path: native-i18n/pnpm-lock.yaml
+
+      - name: Install Dependencies
+        working-directory: native-i18n
+        run: pnpm install --frozen-lockfile
+
+      - name: Generated Files
+        working-directory: native-i18n
+        run: pnpm check:generated
+
+      - name: Unit Tests
+        working-directory: native-i18n
+        run: pnpm test

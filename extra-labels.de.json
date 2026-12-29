@@ -1,0 +1,226 @@
+{
+  "disabledReason": {
+    "unavailable": "Nicht verfügbar"
+  },
+  "common": {
+    "back": "Zurück",
+    "ok": "OK",
+    "done": "Fertig"
+  },
+  "indicator": {
+    "count": "{count} neu",
+    "overflow": "{max}+",
+    "dot": "Neu"
+  },
+  "notifications": {
+    "markRead": "Als gelesen markieren",
+    "markUnread": "Als ungelesen markieren"
+  },
+  "passwordInput": {
+    "rules": {
+      "minLength": "Mindestens {count} Zeichen",
+      "uppercase": "Ein Großbuchstabe",
+      "lowercase": "Ein Kleinbuchstabe",
+      "digit": "Eine Zahl",
+      "special": "Ein Sonderzeichen"
+    }
+  },
+  "otpInput": {
+    "label": "Einmalcode",
+    "resend": "Code erneut senden",
+    "resendIn": "Erneut senden in {time}"
+  },
+  "input": {
+    "counter": "{count} von {max} Zeichen"
+  },
+  "select": {
+    "clear": "Auswahl aufheben",
+    "more": "+{count}",
+    "emptyDescription": "Versuchen Sie eine andere Suche oder kommen Sie später wieder.",
+    "errorDescription": "Prüfen Sie die Verbindung und versuchen Sie es erneut.",
+    "denied": "Kein Zugriff auf diese Optionen",
+    "deniedDescription": "Bitten Sie die Person, die Ihr Konto verwaltet, um Zugriff."
+  },
+  "colorPicker": {
+    "custom": "Eigene Farbe",
+    "hue": "Farbton",
+    "saturation": "Sättigung",
+    "brightness": "Helligkeit"
+  },
+  "collapsible": {
+    "expanded": "Ausgeklappt",
+    "collapsed": "Eingeklappt"
+  },
+  "phoneInput": {
+    "selectedCountry": "Land: {country}",
+    "choose": "Land wählen"
+  },
+  "switch": {
+    "on": "An",
+    "off": "Aus"
+  },
+  "checkbox": {
+    "checked": "Aktiviert",
+    "unchecked": "Nicht aktiviert",
+    "mixed": "Teilweise"
+  },
+  "rating": {
+    "value": "{value} von {max} Sternen"
+  },
+  "slider": {
+    "rangeStart": "Minimum",
+    "rangeEnd": "Maximum"
+  },
+  "calendar": {
+    "marked": "Markiert",
+    "previousMonth": "Voriger Monat",
+    "nextMonth": "Nächster Monat"
+  },
+  "dateRangeInput": {
+    "range": "{from} bis {to}"
+  },
+  "video": {
+    "play": "Abspielen",
+    "pause": "Pause",
+    "soundOn": "Ton an",
+    "soundOff": "Ton aus"
+  },
+  "timeline": {
+    "done": "Erledigt",
+    "current": "Läuft",
+    "pending": "Ausstehend",
+    "error": "Fehlgeschlagen"
+  },
+  "filePicker": {
+    "library": "Aus der Mediathek wählen",
+    "takePhoto": "Foto aufnehmen",
+    "recordVideo": "Video aufnehmen",
+    "files": "Datei wählen"
+  },
+  "uploader": {
+    "add": "Dateien hinzufügen",
+    "uploaded": "Hochgeladen"
+  },
+  "errorText": {
+    "unexpected": "Etwas ist schiefgelaufen. Versuchen Sie es erneut.",
+    "unprocessableEntity": "Das ist gerade nicht möglich."
+  },
+  "wizard": {
+    "step": "Schritt {index} von {total}",
+    "counter": "{index}/{total}"
+  },
+  "bulkActions": {
+    "deselectAll": "Alle abwählen",
+    "selectAll": "Alle auswählen"
+  },
+  "carousel": {
+    "pause": "Diashow anhalten",
+    "play": "Diashow abspielen"
+  },
+  "field": {
+    "required": "Pflichtfeld"
+  },
+  "numberInput": {
+    "decrease": "Verringern",
+    "increase": "Erhöhen"
+  },
+  "timeInput": {
+    "range": "Zwischen {from} und {to}",
+    "keyboard": "Uhrzeit eingeben",
+    "dial": "Auf der Uhr wählen"
+  },
+  "camera": {
+    "denied": "Der Kamerazugriff ist aus. Erlauben Sie ihn in den Geräteeinstellungen, um fortzufahren.",
+    "openSettings": "Einstellungen öffnen",
+    "unavailable": "Dieses Gerät hat keine Kamera.",
+    "failed": "Die Kamera konnte nicht gestartet werden. Vielleicht nutzt sie gerade eine andere App."
+  },
+  "deviceAccess": {
+    "allow": "Erlauben",
+    "notNow": "Jetzt nicht",
+    "openSettings": "Einstellungen öffnen",
+    "unavailable": "Dieses Gerät hat diese Funktion nicht.",
+    "granted": "Zugriff erlaubt",
+    "camera": {
+      "title": "Kamerazugriff erlauben",
+      "description": "Nutzen Sie die Kamera, um Dokumente zu fotografieren und Codes zu scannen, ohne die App zu verlassen.",
+      "blocked": "Der Kamerazugriff ist aus. Aktivieren Sie ihn in den Geräteeinstellungen."
+    },
+    "location": {
+      "title": "Standortzugriff erlauben",
+      "description": "Wir zeigen Ihnen auf der Karte, was in Ihrer Nähe ist, während Sie die App nutzen.",
+      "blocked": "Der Standortzugriff ist aus. Aktivieren Sie ihn in den Geräteeinstellungen."
+    },
+    "notifications": {
+      "title": "Benachrichtigungen aktivieren",
+      "description": "Erhalten Sie Infos zu Bestellungen, Nachrichten und Erinnerungen, sobald sie eintreffen.",
+      "blocked": "Benachrichtigungen sind aus. Aktivieren Sie sie in den Geräteeinstellungen."
+    }
+  },
+  "notificationSettings": {
+    "permission": "Berechtigung",
+    "on": "Aktiviert",
+    "off": "Deaktiviert",
+    "quiet": "Stille Zustellung",
+    "notAsked": "Nicht aktiviert",
+    "enable": "Benachrichtigungen aktivieren",
+    "manage": "In Einstellungen verwalten",
+    "channels": "Benachrichtigungsarten",
+    "channelOn": "An",
+    "channelOff": "Aus"
+  },
+  "barcodeScanner": {
+    "read": "Code gelesen: {value}"
+  },
+  "cameraCapture": {
+    "shutter": "Foto aufnehmen",
+    "retake": "Neu aufnehmen",
+    "use": "Foto verwenden",
+    "flip": "Kamera wechseln",
+    "flash": "Blitz",
+    "flashAuto": "Automatisch",
+    "flashOn": "An",
+    "flashOff": "Aus",
+    "guideDocument": "Dokument in den Rahmen legen",
+    "guideFace": "Gesicht ins Oval halten",
+    "captured": "Foto aufgenommen",
+    "count": "{count} von {max} Fotos",
+    "removePhoto": "Foto {index} entfernen"
+  },
+  "mapView": {
+    "myLocation": "Meinen Standort anzeigen"
+  },
+  "chip": {
+    "valueFormat": "{label}: {value}"
+  },
+  "currencyInput": {
+    "toggleSign": "Vorzeichen wechseln"
+  },
+  "molda": {
+    "enums": {
+      "unknown": "Sonstiges"
+    }
+  },
+  "offline": {
+    "title": "Keine Verbindung",
+    "description": "Sie sind offline. Was Sie sehen, ist vielleicht veraltet.",
+    "updatedAt": "Aktualisiert um {time}"
+  },
+  "chat": {
+    "newMessages": "Neue Nachrichten",
+    "placeholder": "Nachricht",
+    "send": "Senden",
+    "sending": "Wird gesendet",
+    "sent": "Gesendet",
+    "failed": "Nicht gesendet",
+    "read": "Gelesen",
+    "you": "Sie",
+    "typingOne": "{name} schreibt…",
+    "typingTwo": "{first} und {second} schreiben…",
+    "typingSeveral": "{name} und {others} weitere schreiben…"
+  },
+  "connection": {
+    "reconnecting": "Neu verbinden…",
+    "queued": "Was Sie senden, geht raus, sobald Sie wieder online sind."
+  }
+}

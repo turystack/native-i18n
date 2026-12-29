@@ -1,0 +1,226 @@
+{
+  "disabledReason": {
+    "unavailable": "Indisponible"
+  },
+  "common": {
+    "back": "Retour",
+    "ok": "OK",
+    "done": "Terminé"
+  },
+  "indicator": {
+    "count": "{count} nouveaux",
+    "overflow": "{max}+",
+    "dot": "Nouveau"
+  },
+  "notifications": {
+    "markRead": "Marquer comme lue",
+    "markUnread": "Marquer comme non lue"
+  },
+  "passwordInput": {
+    "rules": {
+      "minLength": "Au moins {count} caractères",
+      "uppercase": "Une lettre majuscule",
+      "lowercase": "Une lettre minuscule",
+      "digit": "Un chiffre",
+      "special": "Un caractère spécial"
+    }
+  },
+  "otpInput": {
+    "label": "Code à usage unique",
+    "resend": "Renvoyer le code",
+    "resendIn": "Renvoi dans {time}"
+  },
+  "input": {
+    "counter": "{count} sur {max} caractères"
+  },
+  "select": {
+    "clear": "Effacer la sélection",
+    "more": "+{count}",
+    "emptyDescription": "Essayez une autre recherche ou revenez plus tard.",
+    "errorDescription": "Vérifiez la connexion et réessayez.",
+    "denied": "Pas d’accès à ces options",
+    "deniedDescription": "Demandez l’accès à la personne qui gère votre compte."
+  },
+  "colorPicker": {
+    "custom": "Couleur personnalisée",
+    "hue": "Teinte",
+    "saturation": "Saturation",
+    "brightness": "Luminosité"
+  },
+  "collapsible": {
+    "expanded": "Développé",
+    "collapsed": "Réduit"
+  },
+  "phoneInput": {
+    "selectedCountry": "Pays : {country}",
+    "choose": "Choisissez le pays"
+  },
+  "switch": {
+    "on": "Activé",
+    "off": "Désactivé"
+  },
+  "checkbox": {
+    "checked": "Coché",
+    "unchecked": "Non coché",
+    "mixed": "Partiel"
+  },
+  "rating": {
+    "value": "{value} sur {max} étoiles"
+  },
+  "slider": {
+    "rangeStart": "Minimum",
+    "rangeEnd": "Maximum"
+  },
+  "calendar": {
+    "marked": "Marqué",
+    "previousMonth": "Mois précédent",
+    "nextMonth": "Mois suivant"
+  },
+  "dateRangeInput": {
+    "range": "{from} au {to}"
+  },
+  "video": {
+    "play": "Lire",
+    "pause": "Pause",
+    "soundOn": "Son activé",
+    "soundOff": "Son désactivé"
+  },
+  "timeline": {
+    "done": "Terminé",
+    "current": "En cours",
+    "pending": "En attente",
+    "error": "Échec"
+  },
+  "filePicker": {
+    "library": "Choisir dans la photothèque",
+    "takePhoto": "Prendre une photo",
+    "recordVideo": "Filmer une vidéo",
+    "files": "Choisir un fichier"
+  },
+  "uploader": {
+    "add": "Ajouter des fichiers",
+    "uploaded": "Envoyé"
+  },
+  "errorText": {
+    "unexpected": "Un problème est survenu. Réessayez.",
+    "unprocessableEntity": "Impossible de le faire pour le moment."
+  },
+  "wizard": {
+    "step": "Étape {index} sur {total}",
+    "counter": "{index}/{total}"
+  },
+  "bulkActions": {
+    "deselectAll": "Tout désélectionner",
+    "selectAll": "Tout sélectionner"
+  },
+  "carousel": {
+    "pause": "Mettre le diaporama en pause",
+    "play": "Lancer le diaporama"
+  },
+  "field": {
+    "required": "obligatoire"
+  },
+  "numberInput": {
+    "decrease": "Diminuer",
+    "increase": "Augmenter"
+  },
+  "timeInput": {
+    "range": "Entre {from} et {to}",
+    "keyboard": "Saisir l’heure",
+    "dial": "Choisir sur l’horloge"
+  },
+  "camera": {
+    "denied": "L’accès à l’appareil photo est désactivé. Autorisez-le dans les réglages de l’appareil pour continuer.",
+    "openSettings": "Ouvrir les réglages",
+    "unavailable": "Cet appareil n’a pas d’appareil photo.",
+    "failed": "Impossible de démarrer l’appareil photo. Il est peut-être utilisé par une autre app."
+  },
+  "deviceAccess": {
+    "allow": "Autoriser",
+    "notNow": "Pas maintenant",
+    "openSettings": "Ouvrir les réglages",
+    "unavailable": "Cet appareil n’a pas cette fonction.",
+    "granted": "Accès autorisé",
+    "camera": {
+      "title": "Autoriser l’appareil photo",
+      "description": "Utilisez l’appareil photo pour photographier des documents et lire des codes sans quitter l’app.",
+      "blocked": "L’accès à l’appareil photo est désactivé. Activez-le dans les réglages de l’appareil."
+    },
+    "location": {
+      "title": "Autoriser la localisation",
+      "description": "Nous affichons sur la carte ce qui est près de vous pendant que vous utilisez l’app.",
+      "blocked": "L’accès à la position est désactivé. Activez-le dans les réglages de l’appareil."
+    },
+    "notifications": {
+      "title": "Activer les notifications",
+      "description": "Recevez des nouvelles sur les commandes, les messages et les rappels dès qu’ils arrivent.",
+      "blocked": "Les notifications sont désactivées. Activez-les dans les réglages de l’appareil."
+    }
+  },
+  "notificationSettings": {
+    "permission": "Autorisation",
+    "on": "Activées",
+    "off": "Désactivées",
+    "quiet": "Réception silencieuse",
+    "notAsked": "Non activées",
+    "enable": "Activer les notifications",
+    "manage": "Gérer dans les réglages",
+    "channels": "Types de notification",
+    "channelOn": "Activée",
+    "channelOff": "Désactivée"
+  },
+  "barcodeScanner": {
+    "read": "Code lu : {value}"
+  },
+  "cameraCapture": {
+    "shutter": "Prendre la photo",
+    "retake": "Reprendre",
+    "use": "Utiliser la photo",
+    "flip": "Changer de caméra",
+    "flash": "Flash",
+    "flashAuto": "Automatique",
+    "flashOn": "Activé",
+    "flashOff": "Désactivé",
+    "guideDocument": "Placez le document dans le cadre",
+    "guideFace": "Placez votre visage dans l’ovale",
+    "captured": "Photo prise",
+    "count": "{count} sur {max} photos",
+    "removePhoto": "Retirer la photo {index}"
+  },
+  "mapView": {
+    "myLocation": "Afficher ma position"
+  },
+  "chip": {
+    "valueFormat": "{label} : {value}"
+  },
+  "currencyInput": {
+    "toggleSign": "Changer le signe"
+  },
+  "molda": {
+    "enums": {
+      "unknown": "Autre"
+    }
+  },
+  "offline": {
+    "title": "Pas de connexion",
+    "description": "Vous êtes hors ligne. Ce que vous voyez n’est peut-être pas à jour.",
+    "updatedAt": "Mis à jour à {time}"
+  },
+  "chat": {
+    "newMessages": "Nouveaux messages",
+    "placeholder": "Message",
+    "send": "Envoyer",
+    "sending": "Envoi",
+    "sent": "Envoyé",
+    "failed": "Non envoyé",
+    "read": "Lu",
+    "you": "Vous",
+    "typingOne": "{name} est en train d’écrire…",
+    "typingTwo": "{first} et {second} sont en train d’écrire…",
+    "typingSeveral": "{name} et {others} autres sont en train d’écrire…"
+  },
+  "connection": {
+    "reconnecting": "Reconnexion…",
+    "queued": "Ce que vous envoyez partira au retour de la connexion."
+  }
+}

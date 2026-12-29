@@ -1,0 +1,49 @@
+{
+  "name": "@turystack/native-i18n",
+  "description": "react-i18n's component messages and library error words for native iOS (Swift package NativeI18n) and Android (Gradle module nativei18n), generated with a divergence check.",
+  "private": false,
+  "version": "1.0.0",
+  "type": "module",
+  "packageManager": "pnpm@10.12.3",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "files": [
+    "Package.swift",
+    "ios",
+    "android/nativei18n/build.gradle.kts",
+    "android/nativei18n/src/main",
+    "keys.json",
+    "extra-labels.*.json",
+    "!**/build",
+    "!**/.gradle",
+    "!**/.build",
+    "!**/.kotlin",
+    "!**/.swiftpm",
+    "!**/local.properties",
+    "!**/.DS_Store"
+  ],
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "check:generated": "node scripts/generate.mjs --check",
+    "test": "node --test scripts/*.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/turystack/native-i18n.git"
+  },
+  "turystack": {
+    "catalog": {
+      "level": "when-needed",
+      "area": "iPhone and Android",
+      "purpose": "The words of the native components and of the library errors",
+      "useWhen": "The product has an app for iPhone or Android: it comes with native-ui",
+      "instead": "Importing it by hand",
+      "requires": "Nothing"
+    }
+  },
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}

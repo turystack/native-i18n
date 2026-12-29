@@ -1,0 +1,226 @@
+{
+  "disabledReason": {
+    "unavailable": "Unavailable"
+  },
+  "common": {
+    "back": "Back",
+    "ok": "OK",
+    "done": "Done"
+  },
+  "indicator": {
+    "count": "{count} new",
+    "overflow": "{max}+",
+    "dot": "New"
+  },
+  "notifications": {
+    "markRead": "Mark as read",
+    "markUnread": "Mark as unread"
+  },
+  "passwordInput": {
+    "rules": {
+      "minLength": "At least {count} characters",
+      "uppercase": "An uppercase letter",
+      "lowercase": "A lowercase letter",
+      "digit": "A number",
+      "special": "A special character"
+    }
+  },
+  "otpInput": {
+    "label": "One-time code",
+    "resend": "Resend code",
+    "resendIn": "Resend in {time}"
+  },
+  "input": {
+    "counter": "{count} of {max} characters"
+  },
+  "select": {
+    "clear": "Clear selection",
+    "more": "+{count}",
+    "emptyDescription": "Try another search, or come back later.",
+    "errorDescription": "Check your connection and try again.",
+    "denied": "No access to these options",
+    "deniedDescription": "Ask whoever manages your account for access."
+  },
+  "colorPicker": {
+    "custom": "Custom colour",
+    "hue": "Hue",
+    "saturation": "Saturation",
+    "brightness": "Brightness"
+  },
+  "collapsible": {
+    "expanded": "Expanded",
+    "collapsed": "Collapsed"
+  },
+  "phoneInput": {
+    "selectedCountry": "Country: {country}",
+    "choose": "Choose a country"
+  },
+  "switch": {
+    "on": "On",
+    "off": "Off"
+  },
+  "checkbox": {
+    "checked": "Checked",
+    "unchecked": "Not checked",
+    "mixed": "Mixed"
+  },
+  "rating": {
+    "value": "{value} of {max} stars"
+  },
+  "slider": {
+    "rangeStart": "Minimum",
+    "rangeEnd": "Maximum"
+  },
+  "calendar": {
+    "marked": "Marked",
+    "previousMonth": "Previous month",
+    "nextMonth": "Next month"
+  },
+  "dateRangeInput": {
+    "range": "{from} to {to}"
+  },
+  "video": {
+    "play": "Play",
+    "pause": "Pause",
+    "soundOn": "Sound on",
+    "soundOff": "Sound off"
+  },
+  "timeline": {
+    "done": "Done",
+    "current": "In progress",
+    "pending": "Pending",
+    "error": "Failed"
+  },
+  "filePicker": {
+    "library": "Choose from library",
+    "takePhoto": "Take photo",
+    "recordVideo": "Record video",
+    "files": "Choose file"
+  },
+  "uploader": {
+    "add": "Add files",
+    "uploaded": "Uploaded"
+  },
+  "errorText": {
+    "unexpected": "Something went wrong. Try again.",
+    "unprocessableEntity": "This cannot be done right now."
+  },
+  "wizard": {
+    "step": "Step {index} of {total}",
+    "counter": "{index}/{total}"
+  },
+  "bulkActions": {
+    "deselectAll": "Deselect all",
+    "selectAll": "Select all"
+  },
+  "carousel": {
+    "pause": "Pause slideshow",
+    "play": "Play slideshow"
+  },
+  "field": {
+    "required": "required"
+  },
+  "numberInput": {
+    "decrease": "Decrease",
+    "increase": "Increase"
+  },
+  "timeInput": {
+    "range": "Between {from} and {to}",
+    "keyboard": "Type the time",
+    "dial": "Pick on the clock"
+  },
+  "camera": {
+    "denied": "Camera access is off. Allow it in the device settings to continue.",
+    "openSettings": "Open settings",
+    "unavailable": "This device has no camera.",
+    "failed": "The camera could not be started. It may be in use by another app."
+  },
+  "deviceAccess": {
+    "allow": "Allow",
+    "notNow": "Not now",
+    "openSettings": "Open settings",
+    "unavailable": "This device does not have this feature.",
+    "granted": "Access allowed",
+    "camera": {
+      "title": "Allow camera access",
+      "description": "Use the camera to photograph documents and scan codes without leaving the app.",
+      "blocked": "Camera access is off. Turn it on in the device settings."
+    },
+    "location": {
+      "title": "Allow location access",
+      "description": "We show what is near you on the map while you use the app.",
+      "blocked": "Location access is off. Turn it on in the device settings."
+    },
+    "notifications": {
+      "title": "Turn on notifications",
+      "description": "Get updates on orders, messages and reminders as they happen.",
+      "blocked": "Notifications are off. Turn them on in the device settings."
+    }
+  },
+  "notificationSettings": {
+    "permission": "Permission",
+    "on": "On",
+    "off": "Off",
+    "quiet": "Delivered quietly",
+    "notAsked": "Not turned on",
+    "enable": "Turn on notifications",
+    "manage": "Manage in settings",
+    "channels": "Notification types",
+    "channelOn": "On",
+    "channelOff": "Off"
+  },
+  "barcodeScanner": {
+    "read": "Code read: {value}"
+  },
+  "cameraCapture": {
+    "shutter": "Take photo",
+    "retake": "Retake",
+    "use": "Use photo",
+    "flip": "Switch camera",
+    "flash": "Flash",
+    "flashAuto": "Automatic",
+    "flashOn": "On",
+    "flashOff": "Off",
+    "guideDocument": "Fit the document inside the frame",
+    "guideFace": "Fit your face inside the oval",
+    "captured": "Photo taken",
+    "count": "{count} of {max} photos",
+    "removePhoto": "Remove photo {index}"
+  },
+  "mapView": {
+    "myLocation": "Show my location"
+  },
+  "chip": {
+    "valueFormat": "{label}: {value}"
+  },
+  "currencyInput": {
+    "toggleSign": "Change sign"
+  },
+  "molda": {
+    "enums": {
+      "unknown": "Other"
+    }
+  },
+  "offline": {
+    "title": "No connection",
+    "description": "You are offline. What you see may be out of date.",
+    "updatedAt": "Updated at {time}"
+  },
+  "chat": {
+    "newMessages": "New messages",
+    "placeholder": "Message",
+    "send": "Send",
+    "sending": "Sending",
+    "sent": "Sent",
+    "failed": "Not sent",
+    "read": "Read",
+    "you": "You",
+    "typingOne": "{name} is typing…",
+    "typingTwo": "{first} and {second} are typing…",
+    "typingSeveral": "{name} and {others} others are typing…"
+  },
+  "connection": {
+    "reconnecting": "Reconnecting…",
+    "queued": "What you send goes out when you are back online."
+  }
+}
