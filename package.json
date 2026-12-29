@@ -2,7 +2,7 @@
   "name": "@turystack/native-i18n",
   "description": "react-i18n's component messages and library error words for native iOS (Swift package NativeI18n) and Android (Gradle module nativei18n), generated with a divergence check.",
   "private": false,
-  "version": "1.0.1",
+  "version": "1.1.0",
   "type": "module",
   "packageManager": "pnpm@10.12.3",
   "engines": {
